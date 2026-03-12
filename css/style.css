@@ -1,0 +1,14 @@
+/* Center theme buttons on small screens */
+@media (max-width: 767px) {
+  .discussion-menu {
+    text-align: center !important;
+    margin-top: 15px;
+  }
+}
+
+/* Uniform circular image styling */
+.picture-size {
+  width: 200px;
+  height: 200px;
+  object-fit: cover;
+}

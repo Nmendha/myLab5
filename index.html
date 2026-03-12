@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en" data-bs-theme="dark">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Animals</title>
+
+  <!-- Bootstrap -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+
+  <!-- Custom CSS -->
+  <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+<div class="container py-4">
+
+  <!-- Header Row -->
+  <div class="row align-items-center mb-4">
+    
+    <!-- Title -->
+    <div class="col-md-6">
+      <h1>Animals</h1>
+    </div>
+
+    <!-- Theme Toggle -->
+    <div class="col-md-6 text-md-end discussion-menu">
+      <div class="btn-group">
+        <button class="btn btn-secondary btn-sm" data-bs-theme-value="dark">Dark</button>
+        <button class="btn btn-light btn-sm" data-bs-theme-value="light">Light</button>
+      </div>
+    </div>
+
+  </div>
+
+  <!-- Search + Navigation Row -->
+  <div class="row mb-4 align-items-center">
+
+    <!-- Search -->
+    <div class="col-md-4 mb-3 mb-md-0">
+      <input type="text" class="form-control" placeholder="Search Animals">
+    </div>
+
+    <!-- Navigation Links -->
+    <div class="col-md-8 text-md-end">
+      <a href="#" class="text-primary me-3 text-decoration-none">Adaptations</a>
+      <a href="#" class="btn btn-primary btn-sm me-3">Behavior</a>
+      <a href="#" class="text-primary me-3 text-decoration-none">Conservation</a>
+      <a href="#" class="text-primary text-decoration-none">Diversity</a>
+    </div>
+
+  </div>
+
+  <!-- Cards Section -->
+  <div class="row">
+
+    <!-- Penguins -->
+    <div class="col-md-4 mb-4">
+      <div class="card bg-dark border-secondary text-center p-4 h-100">
+        <img src="images/penguins.jpg"
+             class="rounded-circle mx-auto picture-size"
+             alt="Penguins">
+      </div>
+    </div>
+
+    <!-- Puppies -->
+    <div class="col-md-4 mb-4">
+      <div class="card bg-dark border-secondary text-center p-4 h-100">
+        <img src="images/puppies.webp"
+             class="rounded-circle mx-auto picture-size"
+             alt="Puppies">
+      </div>
+    </div>
+
+    <!-- Cat -->
+    <div class="col-md-4 mb-4">
+      <div class="card bg-dark border-secondary text-center p-4 h-100">
+        <img src="images/Cat.jpg"
+             class="rounded-circle mx-auto picture-size"
+             alt="Cat">
+      </div>
+    </div>
+
+  </div>
+
+</div>
+
+<!-- Bootstrap JS -->
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+
+<!-- Theme Toggle Script -->
+<script src="js/darkmodetoggle.js"></script>
+
+</body>
+</html>

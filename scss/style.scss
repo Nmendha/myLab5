@@ -1,0 +1,62 @@
+/* LIGHT MODE DEFAULT */
+body {
+  background-color: white;
+  color: black;
+}
+
+/* DARK MODE */
+body.dark-mode {
+  background-color: #1f252b;
+  color: white;
+}
+
+/* Container width */
+.container {
+  max-width: 1100px;
+}
+
+/* Cards */
+.card {
+  background-color: white;
+  border: 1px solid #ddd;
+  color: black;
+  text-align: center;
+  padding-top: 20px;
+}
+
+body.dark-mode .card {
+  background-color: #242c33;
+  border: 1px solid #333;
+  color: white;
+}
+
+/* Search */
+input.form-control {
+  background-color: white;
+  color: black;
+}
+
+body.dark-mode input.form-control {
+  background-color: #2b3238;
+  border: 1px solid #444;
+  color: white;
+}
+
+/* Navigation */
+.discussion-menu .nav-link {
+  color: #0d6efd;
+}
+
+body.dark-mode .discussion-menu .nav-link {
+  color: #8fa3ff;
+}
+
+/* Circular Images */
+.animal-img {
+  width: 220px;
+  height: 220px;
+  object-fit: cover;
+  border-radius: 50%;
+  display: block;
+  margin: 20px auto;
+}
